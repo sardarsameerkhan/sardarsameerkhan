@@ -1,6 +1,6 @@
 <!-- 1. TOP BANNER -->
 <p align="center">
-  <img src="./assets/banner.png" alt="Sardar Sameer Khan Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/sardarsameerkhan/sardarsameerkhan/main/assets/banner.png" alt="Sardar Sameer Khan Banner" width="100%" />
 </p>
 
 <!-- 2. TOP INFO BADGES -->
@@ -56,12 +56,12 @@ I enjoy turning research concepts into working intelligent systems—from multim
   <tr>
     <td width="50%">
       <a href="https://github.com/sardarsameerkhan/multimodal-cancer-diagnosis">
-        <img src="./assets/project-1.png" alt="Multimodal Cancer Diagnosis" width="100%" />
+        <img src="https://raw.githubusercontent.com/sardarsameerkhan/sardarsameerkhan/main/assets/project-1.png" alt="Multimodal Cancer Diagnosis" width="100%" />
       </a>
     </td>
     <td width="50%">
       <a href="https://github.com/sardarsameerkhan/genai-four-models-app">
-        <img src="./assets/project-2.png" alt="GenAI Four Models App" width="100%" />
+        <img src="https://raw.githubusercontent.com/sardarsameerkhan/sardarsameerkhan/main/assets/project-2.png" alt="GenAI Four Models App" width="100%" />
       </a>
     </td>
   </tr>
