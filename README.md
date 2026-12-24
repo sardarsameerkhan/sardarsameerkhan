@@ -27,7 +27,7 @@
 
 ### ✨ About Me
 
-I'm **Sardar Sameer Khan**, an **AI Engineer** focused on machine learning, deep learning, and generative AI.
+I'm **Sameer**, an **AI Engineer** focused on machine learning, deep learning, and generative AI.
 
 I enjoy turning research concepts into working intelligent systems—from multimodal medical diagnosis models to unified generative AI apps.
 
@@ -35,18 +35,39 @@ I enjoy turning research concepts into working intelligent systems—from multim
 
 ### 🛠️ Tech Stack
 
-#### Languages & AI/ML
+#### Languages & Frameworks
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv" />
+  <img src="https://skillicons.dev/icons?i=python,cs,dart,flutter,fastapi,firebase" />
 </p>
 
-#### Tools & Platforms
+#### AI / ML & Computer Vision
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-LLMs-2d7d9a?style=flat-square&logo=langchain&logoColor=white&labelColor=0f172a" />
+  <img src="https://img.shields.io/badge/CUDA-GPU%20Compute-2d7d9a?style=flat-square&logo=nvidia&logoColor=white&labelColor=0f172a" />
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-2d7d9a?style=flat-square&logo=jupyter&logoColor=white&labelColor=0f172a" />
+  <img src="https://img.shields.io/badge/Gradio-Apps-2d7d9a?style=flat-square&logo=gradio&logoColor=white&labelColor=0f172a" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-Models-2d7d9a?style=flat-square&logo=huggingface&logoColor=white&labelColor=0f172a" />
+  <img src="https://img.shields.io/badge/NumPy-Scientific-2d7d9a?style=flat-square&logo=numpy&logoColor=white&labelColor=0f172a" />
+  <img src="https://img.shields.io/badge/Pandas-Data-2d7d9a?style=flat-square&logo=pandas&logoColor=white&labelColor=0f172a" />
+</p>
+
+#### Databases & Tools
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker" />
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/SQL-Databases-2d7d9a?style=flat-square&logo=databricks&logoColor=white&labelColor=0f172a" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-2d7d9a?style=flat-square&logo=fastapi&logoColor=white&labelColor=0f172a" />
+  <img src="https://img.shields.io/badge/Firebase-BaaS-2d7d9a?style=flat-square&logo=firebase&logoColor=white&labelColor=0f172a" />
+</p>
+
 #### Core Focus
-`Deep Learning` · `Generative AI` · `Computer Vision` · `RAG` · `Diffusion Models` · `Multimodal AI`
+`Deep Learning` · `Generative AI` · `Computer Vision` · `RAG` · `Diffusion Models` · `Multimodal AI` · `EfficientNetB7`
 
 ---
 
