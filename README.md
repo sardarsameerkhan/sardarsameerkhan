@@ -97,9 +97,13 @@ I enjoy turning research concepts into working intelligent systems—from multim
 
 ### 🏆 GitHub Trophies
 
+---
+
+### 🏆 GitHub Trophies
+
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=sardarsameerkhan&theme=nord&no-bg=true&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+    <img src="https://github-trophies.vercel.app/?username=sardarsameerkhan&theme=nord&no-bg=true&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" />
   </a>
 </p>
 
