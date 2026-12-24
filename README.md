@@ -43,27 +43,18 @@ I enjoy turning research concepts into working intelligent systems—from multim
 #### AI / ML & Computer Vision
 <p>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/LangChain-LLMs-2d7d9a?style=flat-square&logo=langchain&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/CUDA-GPU%20Compute-2d7d9a?style=flat-square&logo=nvidia&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Jupyter-Notebook-2d7d9a?style=flat-square&logo=jupyter&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Gradio-Apps-2d7d9a?style=flat-square&logo=gradio&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-Models-2d7d9a?style=flat-square&logo=huggingface&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/NumPy-Scientific-2d7d9a?style=flat-square&logo=numpy&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Pandas-Data-2d7d9a?style=flat-square&logo=pandas&logoColor=white&labelColor=0f172a" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" title="Jupyter Notebook" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" title="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" title="Pandas" />
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face" title="Hugging Face" />
+  <img src="https://cdn.simpleicons.org/langchain/2d7d9a" width="48" height="48" alt="LangChain" title="LangChain" />
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" width="48" height="48" alt="CUDA" title="CUDA / NVIDIA" />
+  <img src="https://cdn.simpleicons.org/gradio/FF7C00" width="48" height="48" alt="Gradio" title="Gradio" />
 </p>
 
 #### Databases & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-Databases-2d7d9a?style=flat-square&logo=databricks&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/FastAPI-Backend-2d7d9a?style=flat-square&logo=fastapi&logoColor=white&labelColor=0f172a" />
-  <img src="https://img.shields.io/badge/Firebase-BaaS-2d7d9a?style=flat-square&logo=firebase&logoColor=white&labelColor=0f172a" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,vscode,git,github,linux,docker" />
 </p>
 
 #### Core Focus
