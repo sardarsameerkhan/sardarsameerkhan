@@ -75,6 +75,33 @@ I enjoy turning research concepts into working intelligent systems—from multim
     <li>Includes EfficientNetB7-based modeling, notebooks, and structured evaluation pipelines.</li>
   </ul>
 </details>
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sardarsameerkhan&theme=github_dark&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=2d7d9a&border_color=1e3a5f&chart_color=2d7d9a" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sardarsameerkhan&theme=github_dark&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=2d7d9a&border_color=1e3a5f" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sardarsameerkhan&theme=github_dark&utcOffset=5&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=2d7d9a&border_color=1e3a5f&chart_color=2d7d9a" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sardarsameerkhan&theme=github_dark&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=2d7d9a&border_color=1e3a5f&chart_color=2d7d9a" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sardarsameerkhan&theme=github_dark&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=2d7d9a&border_color=1e3a5f" width="49%" />
+</p>
+
+---
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=sardarsameerkhan&theme=nord&no-bg=true&column=4&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+  </a>
+</p>
 
 <details>
   <summary><b>✦ GenAI Four Models App — Features & technical highlights</b></summary>
